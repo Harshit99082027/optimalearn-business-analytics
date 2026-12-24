@@ -1,0 +1,18 @@
+{
+  "data": "simulated, seed 20261226",
+  "tutors": 40,
+  "learners": 1891,
+  "mean_utilisation_pct": 65.3,
+  "idle_contracted_hours": 1270,
+  "tutors_below_55pct_utilisation": 13,
+  "monthly_revenue_inr": 4733009,
+  "monthly_contribution_inr": 2851410,
+  "contribution_margin_pct": 60.2,
+  "contribution_per_learner_inr": 1508,
+  "best_subject_margin": "Coding",
+  "best_subject_margin_pct": 65.5,
+  "weakest_subject_margin": "Science",
+  "weakest_subject_margin_pct": 50.8,
+  "scenario_fill_half_idle_low_util_extra_contribution_inr": 262267,
+  "scenario_extra_contribution_pct": 9.2
+}

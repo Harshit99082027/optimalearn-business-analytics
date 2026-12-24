@@ -1,0 +1,16 @@
+{
+  "data": "simulated, seed 20261225",
+  "cohorts": 6,
+  "learners": 4721,
+  "completed": 2673,
+  "overall_completion_pct": 56.6,
+  "week4_retention_pct": 83.0,
+  "week12_retention_pct": 66.9,
+  "first_cohort_completion_pct": 53.7,
+  "last_cohort_completion_pct": 60.2,
+  "completion_if_active_week2_pct": 61.1,
+  "completion_if_inactive_week2_pct": 14.8,
+  "inactive_by_week2_share_pct": 9.7,
+  "scenario_recover_15pct_inactive_extra_completions": 32,
+  "scenario_new_completion_pct": 57.3
+}

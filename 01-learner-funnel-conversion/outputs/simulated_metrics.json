@@ -1,0 +1,22 @@
+{
+  "data": "simulated, seed 20261224",
+  "signups": 52100,
+  "paid_enrolments": 3475,
+  "spend_inr": 2413000,
+  "overall_signup_to_paid_pct": 6.67,
+  "stage_conversion_pct": {
+    "signups_to_demo_booked_pct": 38.07,
+    "demo_booked_to_demo_attended_pct": 60.76,
+    "demo_attended_to_trial_started_pct": 65.02,
+    "trial_started_to_paid_enrolments_pct": 44.35
+  },
+  "biggest_leak": "signups_to_demo_booked_pct",
+  "blended_cost_per_paid_inr": 694.0,
+  "cheapest_channel": "Referral",
+  "cheapest_cost_per_paid_inr": 175.0,
+  "dearest_channel": "Paid Social",
+  "dearest_cost_per_paid_inr": 1240.0,
+  "scenario_attendance_plus_10pp_extra_paid": 214,
+  "scenario_attendance_plus_10pp_uplift_pct": 6.2,
+  "scenario_new_blended_cost_per_paid_inr": 654.0
+}
